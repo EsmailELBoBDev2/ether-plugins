@@ -12,6 +12,11 @@ capabilities:
 permissions:
   collections: write
 versions:
+  - version: 2.0.3
+    url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.october.halloween-v2.0.3/community.october.halloween-2.0.3.etherpkg
+    sha256: fd22349a8fa6bea11fe11a67ebc01e1e7778c96fe02f3963e0c5c9304ca6daec
+    releasedAt: "2026-12-07T07:34:39Z"
+    minEther: 0.3.32
   - version: 2.0.2
     url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.october.halloween-v2.0.2/community.october.halloween-2.0.2.etherpkg
     sha256: 4b4b9e2f5739744082205881b773e11a4c037271dbac30c14c035ac22bd11cd6
