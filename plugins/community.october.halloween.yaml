@@ -27,8 +27,3 @@ versions:
     sha256: 4b4b9e2f5739744082205881b773e11a4c037271dbac30c14c035ac22bd11cd6
     releasedAt: "2026-12-07T04:25:08Z"
     minEther: 0.3.32
-  - version: 1.0.1
-    url: https://github.com/braedonsaunders/ether-plugins/releases/download/community.october.halloween-v1.0.1/community.october.halloween-1.0.1.etherpkg
-    sha256: 5efbfebbffaee0d0c1f8df6361fdf55b4f59a692159bf0019fca16460a860d80
-    releasedAt: "2026-11-16T00:00:00Z"
-    minEther: 0.3.14
