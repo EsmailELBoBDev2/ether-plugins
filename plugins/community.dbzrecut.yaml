@@ -1,0 +1,23 @@
+id: community.dbzrecut
+name: Dragon Ball Z Recut
+summary: Team Kienzan's manga-accurate DBZ edit, played through your indexers
+description: Team Kienzan's Dragon Ball Z Recut, the manga-accurate fan edit of Dragon Ball Z that isn't listed on TMDB or TheTVDB, as a library of arcs and episodes, played through your indexers (Usenet, or torrents through your debrid service).
+kind: content
+category: sources
+icon: https://braedonsaunders.github.io/ether-plugins/icons/community.dbzrecut.svg
+repo: https://github.com/EsmailELBoBDev2/ether-community-plugins/tree/main/dbz-recut
+author: Ether community
+license: MIT
+capabilities:
+    - catalog_provider
+    - kind_resolver
+    - ui
+permissions:
+    catalog: read
+    sources: search
+versions:
+    - version: 0.1.1
+      url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.dbzrecut-v0.1.1/community.dbzrecut-0.1.1.etherpkg
+      sha256: b52a06ef2271967ab829548dc79310f82812aeb427f86b23ddbbb08b65c01a09
+      releasedAt: "2026-12-23T20:27:15Z"
+      minEther: 0.4.1
