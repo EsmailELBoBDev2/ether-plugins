@@ -1,8 +1,9 @@
 id: community.theporndb.adult
 name: "ThePornDB"
 summary: "An Adult library from ThePornDB scenes, movies and JAV, with optional hentai from AniList and a Live Cams tab."
-description: "Adds an Adult library from ThePornDB: scenes, movies and JAV, newest first, with studio, performer and tag shelves. Search finds a performer, studio, director, scene or JAV code by name, id or ThePornDB link. Hentai from AniList can be turned on, and a Live Cams tab lists public rooms. Titles play through the owner's own indexers, Usenet and debrid providers, matched strictly by product code or studio and release date. Needs the owner's personal ThePornDB API token. Hide the library from viewers who should not see it with a content rating limit or Allowed libraries."
+description: "Adds an Adult library from ThePornDB: scenes, movies and JAV, newest first, with studio, performer and tag shelves. Search finds a performer, studio, director, scene or JAV code by name, id or ThePornDB link. Hentai from AniList can be turned on, and a Live Cams tab lists public rooms. Titles play through the owner's own indexers, Usenet and debrid providers, matched strictly by product code or studio and release date. Needs the owner's personal ThePornDB API token. It is marked adult, so Ether shows it only once the owner has switched on adult content; viewers who should not see the library can still be kept out with a content rating limit or Allowed libraries."
 kind: content
+adult: true
 repo: https://github.com/EsmailELBoBDev2/ether-community-plugins/tree/main/theporndb
 author: Ether community
 license: MIT
@@ -22,8 +23,8 @@ permissions:
   secrets:
     - apiKey
 versions:
-  - version: 1.18.4
-    url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.theporndb.adult-v1.18.4/community.theporndb.adult-1.18.4.etherpkg
-    sha256: 34ca272eb7b4c609b652e7a04fd1bb7050bc3ae8c7b22d246c6de0eadf2af15a
-    releasedAt: "2026-12-15T10:08:00Z"
+  - version: 1.18.5
+    url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.theporndb.adult-v1.18.5/community.theporndb.adult-1.18.5.etherpkg
+    sha256: c9685fb5cac621b4cb9aa969a807c4cd3a47496e372ef25941055c4abc22dee0
+    releasedAt: "2026-12-24T17:46:52Z"
     minEther: 0.3.29
