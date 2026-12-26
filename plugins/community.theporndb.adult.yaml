@@ -20,8 +20,8 @@ permissions:
   secrets:
     - apiKey
 versions:
-  - version: 1.18.7
-    url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.theporndb.adult-v1.18.7/community.theporndb.adult-1.18.7.etherpkg
-    sha256: d7228ea2de5534b64cdbadefaa393bf6913ef231d48b28cf594a071d74d18cb9
-    releasedAt: "2026-12-26T19:03:39Z"
+  - version: 1.18.8
+    url: https://github.com/EsmailELBoBDev2/ether-community-plugins/releases/download/community.theporndb.adult-v1.18.8/community.theporndb.adult-1.18.8.etherpkg
+    sha256: 698fd52283dd0451291267cd8bcc4dee7968c5512f8a3e5a4a2f484b1bb224db
+    releasedAt: "2026-12-26T23:02:16Z"
     minEther: 0.4.2-beta.7
